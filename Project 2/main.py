@@ -1,4 +1,6 @@
 import random
+import utils.transport
+import utils.session
 randNumber = random.randint(1, 100)
 userGuess = None
 guesses = 0

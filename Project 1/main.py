@@ -1,5 +1,7 @@
 import random
 
+import utils.transport
+import utils.session
 # Snake Water Gun or Rock Paper Scissors
 def gameWin(comp, you):
     # If two values are equal, declare a tie!
